@@ -1,0 +1,53 @@
+{
+  "dataset": "PRCP-1001 RiceLeaf",
+  "classes": [
+    "Bacterial leaf blight",
+    "Brown spot",
+    "Leaf smut"
+  ],
+  "class_counts": [
+    40,
+    40,
+    39
+  ],
+  "split_counts": {
+    "Training": 71,
+    "Validation": 24,
+    "Test": 24
+  },
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      0,
+      8,
+      0
+    ],
+    [
+      2,
+      1,
+      5
+    ]
+  ],
+  "validation_correct": 23,
+  "validation_total": 24,
+  "best_epoch": 23,
+  "unreadable_images": 0,
+  "exact_duplicates": 0,
+  "width_range": [
+    250,
+    3081
+  ],
+  "height_range": [
+    71,
+    900
+  ],
+  "examples": [
+    "DSC_0382.JPG",
+    "DSC_0105.jpg",
+    "DSC_0330.jpg"
+  ]
+}
